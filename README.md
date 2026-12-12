@@ -1,7 +1,7 @@
 # MPC-FM-1
 
 # HI, DEARS! <3 Welcome to try my own view on portable synth FW! 
-# Its try to combine features of MPC + Electron + Roland 303 + MiniD with + ChipTune Binaural + XFEED . With quality beauty sounds in each 7 ENGINES under HUGE Effects in FM-1
+# Its try to combine features of best synths + VA-MiniD with + ChipTune + Binaural + XFEED . With quality beauty sounds in each 7 ENGINES under HUGE Effects in FM-1
 
 # All menu logic is my logic. Wanna give to world easiest interfeises.  I need Yours Opinion about.
 
