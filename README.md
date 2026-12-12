@@ -1,4 +1,4 @@
-# MPC-FM-1
+# INDIGA
 
 # HI, DEARS! <3 Welcome to try my own view on portable synth FW! 
 # Its try to combine features of best synths + VA-MiniD with + ChipTune + Binaural + XFEED . With quality beauty sounds in each 7 ENGINES under HUGE Effects in FM-1
